@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="반딧불 게임즈">
+<g stroke="#ffd84d" stroke-width="4.5" stroke-linecap="round"><path d="M106.2 83.1 L113.6 86.2"/><path d="M79.1 110.2 L82.2 117.6"/><path d="M40.9 110.2 L37.8 117.6"/><path d="M13.8 83.1 L6.4 86.2"/><path d="M13.8 44.9 L6.4 41.8"/><path d="M40.9 17.8 L37.8 10.4"/><path d="M79.1 17.8 L82.2 10.4"/><path d="M106.2 44.9 L113.6 41.8"/></g>
+<circle cx="60" cy="64" r="44" fill="#ffe066" stroke="#4a3b5c" stroke-width="4.5"/><path d="M28 50 Q34 32 52 26" fill="none" stroke="#fffbe0" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="28" cy="66" rx="13" ry="9" transform="rotate(-30 28 66)" fill="#e6f6ff" stroke="#4a3b5c" stroke-width="4"/><ellipse cx="92" cy="66" rx="13" ry="9" transform="rotate(30 92 66)" fill="#e6f6ff" stroke="#4a3b5c" stroke-width="4"/>
+<path d="M50 44 Q44 28 36 20 M70 44 Q76 28 84 20" fill="none" stroke="#4a3b5c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="35" cy="19" r="5.8" fill="#ffe066" stroke="#4a3b5c" stroke-width="3.4"/><circle cx="85" cy="19" r="5.8" fill="#ffe066" stroke="#4a3b5c" stroke-width="3.4"/>
+<circle cx="60" cy="72" r="29" fill="#7a72b8" stroke="#4a3b5c" stroke-width="4.5"/><path d="M34 63 C37 50 47 43 60 43 C73 43 83 50 86 63 C73 57 47 57 34 63Z" fill="#ffb38a" stroke="#4a3b5c" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="51" cy="50" rx="6.5" ry="2.8" fill="#fff" opacity=".6"/><ellipse cx="60" cy="80" rx="20" ry="15" fill="#fff4e6"/>
+<path d="M46 77 q5 -6 10 0 M64 77 q5 -6 10 0" fill="none" stroke="#4a3b5c" stroke-width="3.4" stroke-linecap="round"/>
+<ellipse cx="45" cy="84" rx="4.2" ry="2.7" fill="#ff9fb4" opacity=".75"/><ellipse cx="75" cy="84" rx="4.2" ry="2.7" fill="#ff9fb4" opacity=".75"/>
+<path d="M55 85 q2.5 3 5 0 q2.5 3 5 0" fill="none" stroke="#4a3b5c" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
